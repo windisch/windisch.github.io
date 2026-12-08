@@ -1,83 +1,132 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>windisch.github.io – test page</title>
-  <style>
-    :root {
-      --bg: #fafaf8;
-      --fg: #1c1c1a;
-      --muted: #6b6b66;
-      --border: #deded8;
-      --ok: #1a7f4b;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #151514;
-        --fg: #ecece8;
-        --muted: #9a9a94;
-        --border: #33332f;
-        --ok: #5fcf95;
-      }
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      padding: 16px;
-      background: var(--bg);
-      color: var(--fg);
-      font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
-    }
-    main { width: 100%; max-width: 32rem; }
-    h1 { margin: 0 0 0.25rem; font-size: 1.5rem; }
-    p { margin: 0 0 1.5rem; color: var(--muted); }
-    dl {
-      margin: 0;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      overflow: hidden;
-    }
-    dl > div {
-      display: flex;
-      justify-content: space-between;
-      gap: 1rem;
-      padding: 0.6rem 0.9rem;
-    }
-    dl > div + div { border-top: 1px solid var(--border); }
-    dt { color: var(--muted); }
-    dd {
-      margin: 0;
-      text-align: right;
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 0.875rem;
-      overflow-wrap: anywhere;
-    }
-    .ok { color: var(--ok); }
-  </style>
-</head>
-<body>
-  <main>
-    <h1>It works.</h1>
-    <p>Static test page for GitHub Pages.</p>
-    <dl>
-      <div><dt>Status</dt><dd class="ok">served</dd></div>
-      <div><dt>Host</dt><dd id="host">–</dd></div>
-      <div><dt>Protocol</dt><dd id="protocol">–</dd></div>
-      <div><dt>File last modified</dt><dd id="modified">–</dd></div>
-      <div><dt>JavaScript</dt><dd id="js">not running</dd></div>
-    </dl>
-  </main>
-  <script>
-    document.getElementById("host").textContent = location.host || "(local file)";
-    document.getElementById("protocol").textContent = location.protocol.replace(":", "");
-    document.getElementById("modified").textContent = document.lastModified;
-    var js = document.getElementById("js");
-    js.textContent = "running";
-    js.className = "ok";
-  </script>
-</body>
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+    <meta name="description" content="Personal webpage">
+    <meta name="author" content="Tobias Windisch">
+    <link rel="icon" href="img/favicon.png">
+
+    <title>Tobias Windisch</title>
+
+    <!-- Bootstrap core CSS -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- IE10 viewport hack for Surface/desktop Windows 8 bug -->
+    <link href="assets/css/ie10-viewport-bug-workaround.css" rel="stylesheet">
+
+    <!-- Custom styles for this template -->
+    <link href="css/jumbotron-narrow.css" rel="stylesheet">
+
+    <!-- Just for debugging purposes. Don't actually copy these 2 lines! -->
+    <!--[if lt IE 9]><script src="../../assets/js/ie8-responsive-file-warning.js"></script><![endif]-->
+    <script src="assets/js/ie-emulation-modes-warning.js"></script>
+
+  </head>
+
+  <body>
+
+    <div class="container">
+      <div class="header clearfix">
+        <nav>
+          <ul class="nav nav-pills pull-right">
+            <li role="presentation" class="active"><a href="index.html">about</a></li>
+            <li role="presentation"><a href="research.html">research</a></li>
+            <li role="presentation"><a href="projects.html">projects</a></li>
+            <li role="presentation"><a href="group.html">group</a></li>
+            <li role="presentation"><a href="activities.html">activities</a></li>
+            <li role="presentation"><a href="code.html">code</a></li>
+          </ul>
+        </nav>
+        <h3 class="text-muted">Tobias Windisch</h3>
+      </div>
+
+
+<div class="row top-buffer">
+   <div class="col-xs-5">
+       <img class="img-rounded img-responsive" src="img/me.png"/>
+    </div>
+    <div class="col-xs-7">
+   
+             <p>
+                I'm a research professor for machine learning at <a
+                    href="https://www.hs-kempten.de/en/"
+                    target="_blank">University of
+                Applied Sciences Kempten</a> and one of the heads of
+            the <a
+                  href="https://www.hs-kempten.de/forschung/forschungsinstitute/ims-institut-fuer-maschinelles-sehen"
+                  target="_blank">Institute for Machine Vision</a>.
+My research combines reinforcement learning and optical sensing to develop intelligent control strategies for industrial applications.
+             </p>
+
+              <p>
+                Priorly, I worked on various machine learning projects for
+                     <a
+                         href="https://www.bosch.de/en/our-company/bosch-in-germany/blaichach/"
+                         target="_blank">Robert Bosch GmbH</a> and 
+
+                <a href="https://www.daimler-tss.com/" target="_blank">Daimler TSS GmbH</a> (now <a href="https://www.mercedes-benz-techinnovation.com/" target="_blank">Mercedes-Benz Tech Innovation</a>).
+                I received a PhD in mathematics from <a href="http://www.ovgu.de">OvGU Magdeburg</a> under the supervision of  
+                 <a class="current" href="https://thomas-kahle.de/" target="_blank">Thomas Kahle</a>. 
+                 I hold a Honours Master's degree in
+                 mathematics from <a href="https://www.ma.tum.de/en"
+                     target="_blank">TU Munich</a> within the elite program 
+                 <a href="https://www.cit.tum.de/en/cit/studies/degree-programs/topmath/" target="_blank">TopMath</a>. 
+              </p>
+      </div>
+
+</div>
+
+ <hr>
+
+    <div class="row top-buffer">
+        <div class="col-xs-12">
+
+            <h3>Contact</h3>
+               <div class="row top-buffer">
+                  <div class="col-xs-5">
+                      <h4>Snail mail</h4>
+                        <p>
+                        Prof. Dr. Tobias Windisch</br>
+                        University of Applied Sciences Kempten</br>
+                        Faculty of Mechanical Engineering</br>
+                        Bahnhofstraße 61</br>
+                        87435 Kempten
+                        <p>
+                  </div>
+                  <div class="col-xs-4">
+                      <h4>Digital services</h4>
+
+                        <a href="xxmxxxxaxxxixxxxlxxtxxxxo:xxxxixxxxmxxxxxxs@hxxxxs-xxxkxxxxexxxmpxxxxxten.de" onmouseover="this.href=this.href.replace(/x/g,'');"><img src="img/mail.png"></a>
+                        <a target="_blank" href="https://github.com/windisch"><img src="img/github.png"></a>
+                        <a target="_blank" href="http://orcid.org/0000-0002-5209-4817"><img src="img/orcid.png"></a>
+                        <a target="_blank" href="https://www.linkedin.com/in/tobias-windisch-5176a598"><img src="img/linkedin.png"></a>
+                        <a target="_blank" href="https://keys.openpgp.org/vks/v1/by-fingerprint/66D025CE5CC0B271AEBF4AE5FF80463043EEBBA1"><img src="img/pgp.png"></a>
+
+                        <br/>
+                        <br/>
+                  </div>
+
+                  Feel free to reach out to my <a href="group.html">team</a> if
+                  you have questions regarding our current research
+                  projects!
+               </div>
+
+
+         </div>
+     </div>
+
+     <div class="row top-buffer"></div>
+      <footer class="footer">
+        <p>&copy; <script>document.write(new Date().getFullYear())</script> Tobias Windisch </p>
+      </footer>
+
+    </div> <!-- /container -->
+
+
+    <!-- IE10 viewport hack for Surface/desktop Windows 8 bug -->
+    <script src="assets/js/ie10-viewport-bug-workaround.js"></script>
+  </body>
 </html>

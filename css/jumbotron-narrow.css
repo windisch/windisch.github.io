@@ -1,0 +1,131 @@
+/* Space out content a bit */
+body {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+html {
+    overflow-y: scroll; 
+}
+
+/* Everything but the jumbotron gets side spacing for mobile first views */
+.header,
+.marketing,
+.footer {
+  padding-right: 15px;
+  padding-left: 15px;
+}
+
+/* Custom page header */
+.header {
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e5e5e5;
+}
+/* Make the masthead heading the same height as the navigation */
+.header h3 {
+  margin-top: 0;
+  margin-bottom: 0;
+  line-height: 40px;
+}
+
+/* Custom page footer */
+.footer {
+  padding-top: 19px;
+  color: #777;
+  border-top: 1px solid #e5e5e5;
+}
+
+/* Customize container */
+@media (min-width: 768px) {
+  .container {
+    max-width: 730px;
+  }
+}
+.container-narrow > hr {
+  margin: 30px 0;
+}
+
+.top-buffer { margin-top:20px; }
+.bottom-buffer { margin-bottom:20px; }
+.bottom-buffer-small { margin-bottom:10px; }
+
+/* Main marketing message and sign up button */
+.jumbotron {
+  padding: 15px 15px;
+  text-align: left;
+  border-bottom: 1px solid #e5e5e5;
+}
+.jumbotron .btn {
+  padding: 14px 24px;
+  font-size: 21px;
+}
+
+/* Supporting marketing content */
+.marketing {
+  margin: 40px 0;
+}
+.marketing p + h4 {
+  margin-top: 28px;
+}
+
+#contact_portals .github {
+   background: url("../img/github.png") no-repeat top left;
+   list-style: none;
+   padding: 4px 5px 15px 40px;
+}
+
+#contact_portals .mail {
+   background: url("../img/mail.png") no-repeat top left;
+   list-style: none;
+   padding: 4px 5px 15px 40px;
+}
+
+#contact_portals .pgp {
+   background: url("../img/gpg.png") no-repeat top left;
+   list-style: none;
+   padding: 4px 5px 15px 40px;
+}
+
+#contact_portals .orcid {
+   background: url("../img/orcid.png") no-repeat top left;
+   list-style: none;
+   padding: 4px 5px 15px 40px;
+}
+
+#contact_portals .xing {
+   background: url("../img/xing.png") no-repeat top left;
+   list-style: none;
+   padding: 4px 5px 20px 40px;
+}
+
+#contact_portals .linkedin {
+   background: url("../img/linkedin.png") no-repeat top left;
+   list-style: none;
+   padding: 4px 5px 15px 40px;
+}
+
+#contact_portals .keybase {
+   background: url("../img/keybase.png") no-repeat top left;
+   list-style: none;
+   padding: 4px 5px 15px 40px;
+}
+
+
+/* Responsive: Portrait tablets and up */
+@media screen and (min-width: 768px) {
+  /* Remove the padding we set earlier */
+  .header,
+  .marketing,
+  .footer {
+    padding-right: 0;
+    padding-left: 0;
+  }
+  /* Space out the masthead */
+  .header {
+    margin-bottom: 30px;
+  }
+  /* Remove the bottom border on the jumbotron for visual effect */
+  .jumbotron {
+    border-bottom: 0;
+  }
+}
